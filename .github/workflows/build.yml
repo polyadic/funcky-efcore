@@ -15,12 +15,12 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        efcore: ['3.1.25', '5.0.15', '6.0.3', '7.0.0', '8.0.8', '9.0.1']
+        efcore: ['6.0.36', '7.0.20', '8.0.34', '9.0.23', '10.0.16', '11.0.1']
     env:
       EntityFrameworkCoreVersion: ${{matrix.efcore}}
     steps:
-    - uses: actions/checkout@v4
-    - uses: actions/setup-dotnet@v4
+    - uses: actions/checkout@v7
+    - uses: actions/setup-dotnet@v6
     - name: Restore dependencies
       run: dotnet restore
     - name: Build
@@ -31,11 +31,11 @@ jobs:
   nupkg:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
-    - uses: actions/setup-dotnet@v4
+    - uses: actions/checkout@v7
+    - uses: actions/setup-dotnet@v6
     - name: Generate NuGet Packages
       run: dotnet pack --configuration Release --output nupkg
-    - uses: actions/upload-artifact@v4
+    - uses: actions/upload-artifact@v7
       if: success() && github.ref == 'refs/heads/main'
       with:
         name: nupkg
