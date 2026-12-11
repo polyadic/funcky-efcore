@@ -7,7 +7,6 @@
   On .NET 10+, Funcky 4 ships its own `*OrNoneAsync` extensions for `IAsyncEnumerable<T>`, which would make calls
   on a `DbSet<T>` of EF Core 3.1 and 5.0 ambiguous (it implements both `IQueryable<T>` and `IAsyncEnumerable<T>` there).
 * Breaking: Target frameworks are now `net6.0`, `net8.0`, `net9.0`, `net10.0` and `net11.0`. The `netstandard2.0` and `net7.0` targets were removed.
-* Add support for Entity Framework Core 10.0 and 11.0.
 
 ## 1.3.0
 * Add support for Entity Framework Core 8.0 and 9.0.
