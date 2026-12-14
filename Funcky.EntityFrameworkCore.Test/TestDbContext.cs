@@ -2,7 +2,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace Funcky.EntityFrameworkCore.Test;
 
-internal sealed class TestContext : DbContext
+internal sealed class TestDbContext : DbContext
 {
     public DbSet<Person> People { get; set; } = null!;
 

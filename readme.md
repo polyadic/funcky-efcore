@@ -22,4 +22,4 @@ var firstPerson = await context.Set<Person>().FirstOrNoneAsync();
 firstPerson.AndThen(p => Console.WriteLine($"Hello {p.FirstName}!"));
 ```
 
-[`EntityFrameworkQueryableExtensions`]: https://docs.microsoft.com/en-us/dotnet/api/microsoft.entityframeworkcore.entityframeworkqueryableextensions?view=efcore-5.0
+[`EntityFrameworkQueryableExtensions`]: https://docs.microsoft.com/en-us/dotnet/api/microsoft.entityframeworkcore.entityframeworkqueryableextensions?view=efcore-11.0
