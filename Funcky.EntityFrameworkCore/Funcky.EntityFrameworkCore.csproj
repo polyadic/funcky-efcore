@@ -8,7 +8,7 @@
         <Description>Interoperability between Funcky and EF Core</Description>
         <PackageTags>Functional Monad EFCore EntityFramework</PackageTags>
         <Version>2.0.0</Version>
-        <PackageValidationBaselineVersion>1.0.0</PackageValidationBaselineVersion>
+        <PackageValidationBaselineVersion>2.0.0</PackageValidationBaselineVersion>
         <PackageReadmeFile>readme.md</PackageReadmeFile>
     </PropertyGroup>
     <PropertyGroup Label="Symbols">
